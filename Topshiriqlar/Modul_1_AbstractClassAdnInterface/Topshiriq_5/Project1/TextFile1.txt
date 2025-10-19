@@ -1,0 +1,9 @@
+﻿Ikkita interfeysni o‘z ichiga olgan dastur yozing.
+Birinchi interfeysda — char (belgi) tipidagi argumentni qabul qilib, int (butun son) natija qaytaradigan metod bo‘lsin.
+Ikkinchi interfeysda esa — int (butun son) tipidagi argumentni qabul qilib, char (belgi) natija qaytaradigan metod bo‘lsin.
+Har ikkala interfeysni ham bitta sinfda (klassda) amalga oshiring (ya’ni implementatsiya qiling).
+Keyin metodlar ishlashini tekshirib ko‘ring:
+
+klass obyektining o‘zidan ham,
+
+interfeys tipidagi o‘zgaruvchilar orqali ham chaqirib ishlatish mumkinligini ko‘rsating.

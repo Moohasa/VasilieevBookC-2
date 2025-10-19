@@ -1,0 +1,89 @@
+﻿Dastur juda kichik bo'lib, asosiy metoddagi barcha buyruqlar bir nechtadan
+iborat. Avval `Form mf = new Form()` buyrug'i orqali `Form` klassining `mf` 
+obyekti yaratiladi. Bu — oyna obyekti. Oyna obyektining `Text` xususiyati 
+oynaning sarlavhasi uchun "javob beradi" (u oyna sarlavha satrida ko'rsatiladi)
+. `mf.Text = "Oddiy oyna"` buyrug'i orqali ushbu xususiyatga qiymat beriladi. 
+Shu tarzda biz oyna sarlavhasini belgilaymiz. Oyna balandligi 200 pikselga 
+teng qilinadi. Buning uchun `mf` oyna obyektining `Height` xususiyatiga 200 
+qiymati beriladi (`mf.Height = 200` buyrug'i). Oyna kengligini (piksellarda) 
+belgilash uchun esa `mf.Width = 300` buyrug'i orqali `mf` oyna obyektining 
+`Width` xususiyatiga 300 qiymati beriladi.
+
+Oyna obyektini yaratishning o'zi oynaning ekranda paydo bo'lishini 
+anglatmaydi. Biz faqat oynaning xususiyatlar va tavsiflar haqidagi 
+ma'lumotlarni o'z ichiga olgan obyektni yaratamiz. Oynani ko'rsatish 
+uchun `Application.Run(mf)` buyrug'idan foydalaniladi. Unda `System` 
+nomlar fazosidagi `Application` klassidan statik `Run()` metodi chaqiriladi 
+va metodga oyna obyekti argument sifatida uzatiladi. Natijada oyna ko'rinib 
+qoladi hamda dastur uchun standart xabarlar qayta ishlash sikli ishga tushiriladi.
+Oddiyroq aytganda, oyna ekranda paydo bo'ladi va foydalanuvchi uning bilan 
+o'zaro ta'sir qila oladi.
+
+QO'SHIMCHA MA'LUMOT
+Grafik interfeysli dasturlarni bajarish tamoyili konsolli dasturlarni bajarish 
+usulidan biroz farq qiladi. Konsolli dastur buyruqlarni bajaradi va agar kerak 
+bo'lsa, foydalanuvchi amallarini kutadi (masalan, ma'lumotlarni kiritishda). 
+Grafik interfeysli dasturning ishlashi, asosan, foydalanuvchi amallariga reaksiya 
+berish bilan bog'liq. Dastur, deyarli doim, foydalanuvchi qandaydir amal bajargan
+-yo'qmi, deb tekshirib turadi va agar amal bajarilgan bo'lsa, dastur ushbu 
+amalga reaksiya beradi. Bunday "doimiy tekshirish" rejimi dastur uchun 
+xabarlar qayta ishlash sikli orqali amalga oshiriladi.
+
+Dastur sarlavhasida `System` va `System.Windows.Forms` nomlar fazolari ulanadi
+. Oxirgisi grafik komponentlar klasslari (ushbu holatda `Form` klassi) 
+hamda grafik interfeysni amalga oshirish uchun kerakli boshqa yordamchi 
+vositalar dasturda mavjud bo'lishi uchun zarur. Shuningdek, `Main()` 
+metodining ta'rifidan oldin `[STAThread]` atributining mavjudligiga e'tibor 
+berish kerak. Bu — dastur bajarilganda bitta ishlatuvchi (yagona) oqim modelidan 
+foydalanish kerakligini bildiruvchi ko'rsatma. Bizning dasturimiz juda oddiy. 
+U ushbu ko'rsatmasiz ham ishlaydi. Lekin biz baribir `[STAThread]` ko'rsatmasidan 
+foydalanamiz va keyingi dasturlarda ham undan foydalanishni davom ettiramiz.
+
+
+
+QO'SHIMCHA MA'LUMOT
+`[STAThread]` ko'rsatmasi COM-ob'ektlar bilan ishlashda potentsial muammolardan 
+qochish uchun kerak (COM — Component Object Model so'zlarining qisqartmasi). 
+Ko'pgina COM-ob'ektlar yagona oqimli (STA — Single-Threaded Apartment) modelda 
+ishlashga mo'ljallangan. Oddiyroq aytganda, COM-ob'ekt bitta oqimda yaratilishi 
+va ishlatilishi kerak. Aks holda muammolar yuzaga kelishi mumkin. C# tilida 
+standart holatda MTA rejimi (Multi-Threaded Apartment — ko'p oqimli model) 
+ishlatiladi. `[STAThread]` atributi dasturning asosiy `Main()` metodi oldiga 
+yoziladi va COM-ob'ektlar bilan ishlashda yagona oqimli modeldan foydalanish 
+ko'rsatmasi sifatida xizmat qiladi. Agar dasturda COM-ob'ektlar ishlatilmasa, 
+ushbu atributning ko'rinadigan ta'siri bo'lmaydi. Grafik interfeysli dasturlar 
+yaratishda `Main()` metodi uchun `[STAThread]` atributini ko'rsatish talab 
+qilinadi.
+
+Shuningdek, grafik interfeysli dastur (xususan yuqorida tavsiflangan kabi)
+yaratishning (mumkin bo'lgan usullardan biri) usulini qisqacha tavsiflash 
+o'rinli bo'ladi. Dastur yaratish Visual Studio Express dasturi muhitining 
+**File** menyusidagi **New Project** buyrug'idan boshlanadi. **New Project** 
+oynasida bo'sh loyiha shabloni (**Empty Project**) tanlanadi. Natijada 
+bo'sh loyiha yaratiladi. Bizga unda dasturning asosiy klassini ta'riflovchi 
+faylni qo'shish kerak bo'ladi. Buning uchun loyiha kontekst menyusidagi 
+**Add** buyrug'idan **Class** bandini tanlashimiz mumkin. **Add New Item** 
+muloqot oynasi ochiladi. Loyihaga shuningdek, havolalarni (**Reference**) 
+ham ulash kerak (bizning hollarda bu `System` va `System.Windows.Forms`). 
+Buning uchun loyiha kontekst menyusidagi **Add** buyrug'idan **Reference** 
+buyrug'ini tanlaymiz. **Reference Manager** oynasida loyihaga kiritilishi 
+kerak bo'lgan havolalar uchun belgilash kataklarini qo'yamiz.
+
+
+Standart holatda dastur uchun konsol rejimi belgilanadi. Natijasi shundaki:
+dasturda yaratilgan oyna ochilganda bir vaqtning o'zida konsol oynasi ham namoyish 
+etiladi. Ushbu "yondosh ta'sir"ni bartaraf etish uchun loyiha xususiyatlarida 
+dastur konsol emas, balki Windows dasturi ekanligi ko'rsatilishi kerak. 
+Buning uchun loyiha kontekst menyusidan **Properties** buyrug'ini tanlaymiz. 
+Loyiha xususiyatlari varag'i ochiladi. Ushbu varaqda **Application** bo'limidagi 
+**Output type** tushiriladigan ro'yxatdan **Windows Application** bandini 
+tanlaymiz 
+
+Yuqorida keltirilgan dastur parametrlarini sozlash bo'yicha amallarni bobda 
+keyinroq ko'rib chiqiladigan boshqa misollar uchun ham bajarish kerak bo'ladi.
+
+
+ESLATMA
+Yuqorida asosan loyiha kontekst menyusining buyruqlaridan foydalanganmiz. 
+Albatta, shu kabi amallarni asosiy menyuning bandlari orqali ham bajarish 
+mumkin.

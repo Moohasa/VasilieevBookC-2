@@ -1,0 +1,10 @@
+﻿Statik metod yarating:
+
+1-argument: int[] arr — butun sonlar massivi
+2-argument: int value — qidirilayotgan qiymat
+Metod:
+
+Agar value massivda bo'lsa → birinchi uchragan indeksni qaytaring
+Agar bo'lmasa → istisno (exception) tashlang
+Dasturda ushbu metodni chaqiring, natijani ko'rsating, istisnoni ushlang. 
+

@@ -1,0 +1,13 @@
+﻿Dastur yozing, unda ikki argumentli (birinchi — belgi, 
+ikkinchi — matn) va natijasi butun son bo‘lgan metodlar uchun 
+delegat e’lon qilinadi.
+Asosiy (bosh) klassda ikkita statik metod bo‘lishi kerak:
+
+Birinchi statik metod natija sifatida berilgan belgining (1-argument) 
+matn satrida (2-argument) nechta marta uchrashini qaytaradi.
+
+Ikkinchi statik metod natija sifatida berilgan belgining matn 
+satrida birinchi uchrash indeksini qaytaradi. Agar belgi matnda 
+uchramasa, -1 qaytaradi.
+Asosiy metod (Main) ichida delegatning bir nusxasi yaratiladi va 
+shu nusxa orqali har ikkala statik metod chaqiriladi.

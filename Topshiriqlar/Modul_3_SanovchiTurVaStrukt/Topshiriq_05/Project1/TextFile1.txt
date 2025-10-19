@@ -1,0 +1,12 @@
+﻿Dastur yozing, unda quyidagilar bo'lsin: 
+
+struct e'lon qiling, unda uchta maxfiy (private) int maydoni bo'lsin.
+Uchta konstruktor:
+Bitta argumentli (int a)
+Ikki argumentli (int a, int b)
+Uch argumentli (int a, int b, int c)
+Ikki int tipidagi xususiyat (property):
+Min — uchta maydon orasidagi eng kichik qiymatni qaytarsin.
+Max — eng katta qiymatni qaytarsin.
+Xususiyatlarga qiymat berish (set) holatida nima qilinishini belgilang —
+ya'ni Min = 10 yozilganda nima sodir bo'lsin?

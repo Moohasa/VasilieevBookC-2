@@ -1,0 +1,8 @@
+﻿6. Dastur yozing, unda ikkita interfeys asosida bitta klass yaratiladi.
+
+Birinchi interfeysda simvolli indeksga ega indeksator e’lon qilingan bo‘lib, 
+u butun son qiymatini qaytaradi.
+
+Ikkinchi interfeysda esa butun sonli indeksga ega indeksator e’lon qilingan 
+bo‘lib, u simvol qiymatini qaytaradi.
+

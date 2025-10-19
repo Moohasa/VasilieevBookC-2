@@ -1,0 +1,26 @@
+﻿2. Quyidagi talablarni bajargan holda dastur tuzing:
+
+Bazaviy (asosiy) klassda quyidagilar bo‘lishi kerak:
+
+Himoyalangan matnli maydon (protected string turida).
+
+Matnli argumentga ega konstruktor, bu argument ushbu maydonga qiymat beradi.
+
+Faqat o‘qish uchun mo‘ljallangan, butun sonli abstrakt xossa — bu matn uzunligini qaytaradi.
+
+Faqat o‘qish uchun mo‘ljallangan abstrakt indeksator, indeks argumentiga ega va qiymat qaytarmaydi (lekin aslida qiymatni qaytaradi, ya’ni get bo‘lishi kerak).
+
+Argument sifatida matn qabul qiladigan, natija qaytarmaydigan abstrakt metod — bu yangi matnni o‘rnatish uchun.
+
+Argumentsiz, natija qaytarmaydigan abstrakt metod — bu matnni ekranga chiqarish uchun.
+
+Voris klassda esa:
+
+length xossasi matndagi belgilar sonini qaytaradi.
+
+Indeksator indeksga mos keladigan belgining Unicode kodini (int) qaytaradi.
+
+Matnli metod yangi qiymatni text maydoniga o‘rnatadi.
+
+Argumentsiz metod matnni konsol oynasida chiqaradi.
+

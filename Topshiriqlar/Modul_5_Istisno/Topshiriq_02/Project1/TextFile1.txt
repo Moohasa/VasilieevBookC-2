@@ -1,0 +1,13 @@
+﻿Foydalanuvchi ketma-ket ikkita butun son kiritsin. 
+Dastur katta sonni kichik songa bo'lib, qoldig'ini hisoblasin. 
+Barcha ehtimoliy xatolarni boshqaring. 
+
+Foydalanuvchi 2 ta butun son kiritsin (num1, num2)
+Ikkalasi orasidan kattasi va kichigi aniqlansin
+Kattasini kichikka bo'lib, qoldig'i topilsin: remainder = max % min
+Agar kichik son nol bo'lsa — nolga bo'lish mumkin emas!
+Xatoliklar:
+Noto'g'ri format (harf kiritish)
+Juda katta son (OverflowException)
+Ikki son ham nol bo'lsa
+Qoldiq faqat musbat sonlar uchun aniqlangan

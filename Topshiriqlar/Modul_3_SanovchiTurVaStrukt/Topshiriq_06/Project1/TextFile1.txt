@@ -1,0 +1,12 @@
+﻿Dastur yozing, unda quyidagilar bo'lsin: 
+
+struct e'lon qiling, unda ikki int maydoni bo'lsin — masalan: X va Y.
+Operatorli metodlar (operator overloading) qo'shing:
++ — ikki struktura qo'shilsin: X bilan X, Y bilan Y.
+- — ayirilsin.
+* — ko'paytirilsin.
+Natija — yangi struct obyekti.
+Unar operatorlar (bitta operandli):
++ (unar) — eng katta maydon qiymatini qaytarsin.
+- (unar) — eng kichik maydon qiymatini qaytarsin.
+Ikkalasi ham int qaytarsin.

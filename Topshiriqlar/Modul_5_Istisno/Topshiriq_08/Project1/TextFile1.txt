@@ -1,0 +1,9 @@
+﻿Foydalanuvchi tomonidan yaratilgan xato turidagi klassni o'z ichiga olgan dastur 
+yozing. Klassda belgilar massiviga havola qiluvchi maydon bo'lsin. 
+Klass konstruktoriga butun son uzatilsin — bu massiv hajmini aniqlaydi. 
+Massiv ketma-ket harflar bilan to'ldirilsin (masalan, ‘A’ belgisidan boshlab). 
+Dasturning asosiy metodida belgilar massivi uchun foydalanuvchi tomonidan 
+yaratilgan istisno klassining obyekti yaratilsin. Massiv tarkibini 
+ko'rsatish uchun sun'iy ravishda istisno tashlansin, istisnoni boshqarish 
+esa istisno obyektidagi massiv tarkibini ekranga chiqarishdan iborat 
+bo'lsin. 

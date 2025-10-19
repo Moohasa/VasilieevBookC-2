@@ -1,0 +1,7 @@
+﻿Delegatlar va anonim metodlardan (lambda-ifodalardan) foydalanib,
+hech qanday argumentsiz chaqiriladigan, lekin Fibonachchi 
+ketma-ketligining navbatdagi sonini qaytaradigan delegat namunasini 
+yaratuvchi dastur yozing. Har safar delegat chaqirilganda, 
+ketma-ketlikdagi keyingi son qaytarilishi kerak. 
+Fibonachchi ketma-ketligida dastlabki ikkita son 1 ga teng, 
+keyingi har bir son esa oldingi ikkita sonning yig‘indisiga teng bo‘ladi.

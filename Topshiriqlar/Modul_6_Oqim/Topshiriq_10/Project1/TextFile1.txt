@@ -1,0 +1,6 @@
+﻿10. Dastur yozing, unda yordamchi oqim yordamida quyidagi cheksiz
+hosila hisoblansin:
+
+∏ₙ₌₂^∞ (n³ – 1) / (n³ + 1)
+
+Natija 2/3 ≈ 0.666666666... bilan solishtirilsin.

@@ -1,0 +1,13 @@
+﻿Dastur yozing, unda quyidagilar bo'lsin: 
+
+struct e'lon qiling, uchta maydonga ega bo'lsin: 
+int — butun sonli maydon
+string — matnli maydon
+char — belgili maydon
+Uchta konstruktor (constructor) qo'shing: 
+MyStruct(int son, string matn, char belgi) — uchta argument
+MyStruct(int son, string matn) — ikkita argument (belgi standart qiymatga
+ega bo'lsin)
+MyStruct(string matn) — bitta argument (son = 0, belgi = ' ' yoki '\0')
+Metod qo'shing: void Ko'rsat() — bu metod chaqirilganda barcha uchta 
+maydonning qiymati ekranga chiqarilsin. 

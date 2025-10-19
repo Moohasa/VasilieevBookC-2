@@ -1,0 +1,56 @@
+﻿Quyidagi talablarga javob beradigan dastur tuzing:
+
+🔷 Abstrakt asosiy klass:
+Himoyalangan (protected) maydon bo‘lsin — bu maydon butun sonli massiv (int[]) uchun havola bo‘lsin.
+
+Konstruktor bo‘lsin:
+
+Bitta argument oladi — bu massivning o‘lchami.
+
+Ushbu o‘lcham asosida massiv yaratadi.
+
+Xossa (property) bo‘lsin:
+
+Bu massivning o‘lchamini (uzunligini) qaytaradi.
+
+Abstrakt metod bo‘lsin:
+
+Argumenti yo‘q, hech narsa qaytarmaydi.
+
+Bu metod voris klassda aniqlanishi kerak.
+
+Indeksator bo‘lsin:
+
+int indeks orqali massiv elementlariga kirish va ularni o‘zgartirish imkonini beradi.
+
+🔷 Voris klass:
+Abstrakt metodni shunday aniqlangki, u massivdagi barcha qiymatlarni konsolga chiqaradi.
+
+Indeksatorni shunday yozingki, u orqali massiv elementlari o‘qilishi va o‘zgartirilishi mumkin bo‘lsin.
+
+
+
+
+
+______________________________________________________________________
+
+🧠 Qanday yondashish kerak?
+Abstrakt klass e’lon qiling:
+
+protected int[] arr;
+
+Konstruktor public Base(int size) orqali massiv yarating.
+
+public int Length { get { return arr.Length; } }
+
+public abstract void Show();
+
+public abstract int this[int index] { get; set; }
+
+Voris klass yarating:
+
+class MyClass : Base
+
+Show() metodida for yordamida arr elementlarini Console.WriteLine() bilan chiqaring.
+
+Indeksatorni get va set bilan to‘ldiring: return arr[index]; va arr[index] = value;

@@ -1,0 +1,35 @@
+﻿Dastur yozing, u quyidagilardan iborat bo‘lishi kerak:
+
+Abstrakt klass
+
+Unda:
+
+Abstrakt xossa (property) — get va set bilan.
+
+Abstrakt indeksator — get va set bilan.
+
+Abstrakt metod — parametrlari bo‘lmagan.
+
+Ikki ta interfeys
+
+Har birida quyidagilar bo‘ladi:
+
+Xuddi shunday xossa (property) (get/set)
+
+Xuddi shunday indeksator (get/set)
+
+Xuddi shunday metod
+
+Klass yaratilsin, u:
+
+Abstrakt klassdan meros oladi
+
+Har ikki interfeysni implementatsiya qiladi
+
+Va har bir interfeys uchun xossa, indeksator va metodni
+yaqqol (explicit) tarzda bajaradi
+
+Dasturda:
+
+Obyektning o‘zidan, interfeysli o‘zgaruvchilardan turib xossa,
+indeksator va metodni tekshirib ishlating.

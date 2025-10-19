@@ -1,0 +1,15 @@
+﻿. Ikkita foydalanuvchi tomonidan yaratilgan istisno klassini o'z ichiga 
+olgan dastur yozing:
+
+Birinchi klass Exception dan meros olsin,
+Ikkinchisi ApplicationException dan meros olsin.
+Shuningdek, belgilar massiviga ega bo'lgan, maxfiy maydonli klass yarating 
+hamda unda indeksator bo'lsin. Indeksator orqali massiv elementlariga qiymat 
+berish hamda ularning qiymatini o'qish mumkin bo'lsin.
+
+Indeksatorni shunday yozingki, agar indeks massiv oxirgi chegarasidan oshsa,
+birinchi foydalanuvchi istisnosi tashlansin, agar indeks manfiy bo'lsa, 
+ikkinchi foydalanuvchi istisnosi tashlansin.
+
+Asosiy metodda indekslangan obyektlar uchun funksionallikni tekshirish 
+mexanizmini taklif qiling. 

@@ -1,0 +1,19 @@
+﻿
+7. Bitta dastur yozing, unda **statik umumiy metod** bo'lsin.
+
+Metod:
+- Argument sifatida **T turidagi massiv** (`T[]`) qabul qilsin.
+- Massiv elementlarini **o'sish yoki kamayish tartibida** saralansin.
+- Saralash natijasi **asl massivda** aks etsin (ya'ni yangi massiv yaratilmaydi).
+- Qiymatlarni solishtirish imkonini berish uchun: `where T : IComparable<T>`
+- Solishtirishda `CompareTo()` metodi ishlatilsin.
+
+Masalan:
+```csharp
+int[] arr = { 5, 2, 8, 1 };
+SortAscending(arr);
+// Natija: { 1, 2, 5, 8 }
+
+string[] words = { "banana", "apple", "cherry" };
+SortDescending(words);
+// Natija: { "cherry", "banana", "apple" }

@@ -1,0 +1,11 @@
+﻿Dastur yozing, unda quyidagilar bo'lsin: 
+
+struct e'lon qiling, unda bitta char maydoni bo'lsin.
+Statik metod (static) yarating:
+Argumenti: string matn
+Qaytargani: MyStruct[] — matn uzunligida massiv, har bir struktura 
+maydoni matndagi mos belgi bo'ladi.
+Yana bir metod (statik yoki oddiy):
+Argumenti: MyStruct[] massiv
+Qaytargani: string — barcha char qiymatlarini ketma-ketligidan tashkil topgan 
+satr.

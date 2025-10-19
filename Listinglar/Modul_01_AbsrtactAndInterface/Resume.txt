@@ -1,0 +1,55 @@
+RESUME
+
+
+🔹 1. Abstrakt metod nima?
+- Abstrakt metod — bu tanasiz metod (ya'ni, bajariladigan kodsiz).
+- `abstract` kalit so‘zi bilan e’lon qilinadi.
+- Agar klassda kamida bitta abstrakt metod bo‘lsa, u klass ham `abstract` bo‘lishi kerak.
+
+🔹 2. Abstrakt klass haqida
+- Abstrakt klassdan obyekt yaratib bo‘lmaydi.
+- Ammo undan tip sifatida o‘zgaruvchi e’lon qilish mumkin.
+- U boshqa klasslar uchun shablon bo‘lib xizmat qiladi.
+- Agar voris klass `abstract` bo‘lmasa, u barcha abstrakt metodlarni yozishi majbur.
+
+🔹 3. Abstrakt metodlarning xususiyatlari
+- Ular avtomatik `virtual` hisoblanadi (`virtual` kalit so‘zi yozilmaydi).
+- Voris klassda `override` bilan yozilishi shart.
+- Abstrakt metodlar `static` bo‘lishi mumkin emas.
+
+🔹 4. Abstrakt property (xossa) va indeksatorlar
+- `abstract` kalit so‘zi bilan e’lon qilinadi.
+- `get;` va/yoki `set;` yoziladi, lekin tana bo‘lmaydi.
+- Voris klassda `override` bilan to‘liq yozilishi kerak.
+
+🔹 5. Interfeys haqida
+- Interfeys — faqat metodlar, propertylar, indeksatorlar (va eventlar) e’loni.
+- `interface` kalit so‘zi bilan e’lon qilinadi.
+- Ichidagi barcha a’zolar `public abstract`, lekin kalit so‘zlar yozilmaydi.
+
+🔹 6. Interfeysni klassda ishlatish
+- Klass bir yoki bir nechta interfeysni implement qilishi mumkin.
+- Klass nomidan keyin `:` bilan interfeyslar vergul bilan ajratiladi.
+- Agar klass boshqa klassdan meros olsa, u oldin yoziladi.
+
+🔹 7. Interfeysni implement qilayotganda
+- Klass interfeysdagi barcha a’zolarni yozishi shart.
+- Ular `public` bo‘lishi kerak.
+
+🔹 8. Interfeys obyektlari
+- Interfeysdan obyekt yaratib bo‘lmaydi, lekin o‘zgaruvchi yaratish mumkin.
+- U interfeysni implement qilgan istalgan klass obyektini ushlab tura oladi.
+- Bunday holatda faqat interfeysda e’lon qilingan a’zolarga murojaat qilish mumkin.
+
+🔹 9. Explicit implementatsiya (aniq bajarish)
+- Agar bir nechta interfeyslarda bir xil nomli metodlar/propertylar bo‘lsa, klassda ularni aniq implementatsiya qilish mumkin.
+- Bunda `public` yozilmaydi, va interfeys nomi bilan yoziladi:
+  Misol: `void IFirst.Show() { ... }`
+- Faqat interfeys orqali chaqirish mumkin:
+  Misol: `IFirst obj = new MyClass(); obj.Show();`
+
+✅ Yakuniy eslatmalar:
+- Abstract klass — bu shablon. Interfeys — bu shartnoma.
+- Abstract klassda kod bo‘lishi mumkin, interfeysda faqat e’lon bo‘ladi.
+- Interfeyslar ko‘p funksionallikni birlashtirish uchun juda foydali.
+- Explicit implementatsiya orqali chalkashliklar oldi olinadi.

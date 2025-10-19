@@ -1,0 +1,20 @@
+﻿Quyidagi funksionallikni bajaruvchi dastur tuzing:
+
+Dasturda ikkita interfeys asosida yaratilgan sinf bo‘lishi kerak.
+
+Birinchi interfeysda:
+
+O‘qish va yozish uchun mo‘ljallangan butun sonli (int) xossa (property) 
+bo‘lsin.
+
+Ikkinchi interfeysda:
+
+O‘qish va yozish uchun mo‘ljallangan matnli (string) xossa (property) 
+bo‘lsin.
+
+Har ikkala interfeysda bir xil nomdagi, argumentlarsiz va 
+natija qaytarmaydigan metod bo‘lsin (ya'ni, void tipidagi metod).
+
+Interfeyslar asosida yaratilgan sinfda ushbu metod shunday yozilsinki,
+u konsolda ushbu ikkita xossaning qiymatlarini chiqarib bersin.
+

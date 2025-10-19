@@ -1,0 +1,15 @@
+﻿Dastur yozing, unda quyidagilar bo'lsin: 
+
+struct e'lon qiling, unda bitta maydon bo'lsin — char[] (belgilar massivi).
+Ikki xil konstruktor:
+MyStruct(string matn) — matndan belgilar massivini hosil qiladi
+(matn.ToCharArray()).
+MyStruct(int uzunlik, char belgi) — uzunlik xajmida massiv yaratadi, 
+barcha elementlarga belgi qiymati beriladi.
+Indeksator (this[int index]) qo'shing — massivga o'qish va yozish imkonini 
+bering.
+Metod Teskari() — massivdagi belgilar tartibini teskari qilsin 
+(masalan: 'a','b','c' → 'c','b','a').
+ToString() ni qayta belgilang — u qaytaradigan satrda:
+barcha belgilar ketma-ketligi,
+har bir belgining sonli kodi (masalan, 'A' = 65) ham bo'lsin.

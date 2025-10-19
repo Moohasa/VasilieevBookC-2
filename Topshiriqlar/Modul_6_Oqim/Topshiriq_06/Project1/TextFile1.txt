@@ -1,0 +1,4 @@
+﻿6. Dastur yozing, unda butun sonli bir o'lchamli massiv yaratilsin hamda 
+ikkita yordamchi oqim ishga tushirilsin. Birinchi yordamchi oqim eng katta 
+qiymatli elementni topadi, ikkinchi yordamchi oqim eng kichik qiymatli 
+elementni topadi. Topilgan qiymatlar konsol oynasida ko'rsatilsin.

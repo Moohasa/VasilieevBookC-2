@@ -1,0 +1,60 @@
+REZYUME: KO'RSATKICHLAR (UKAZATELLER) — ASOSIY TUSHUNCHALAR
+
+• Ko'rsatkich — bu boshqa o'zgaruvchining xotiradagi manzilini saqlaydigan maxsus o'zgaruvchi.  
+  Ko'rsatkich e'lon qilishda:  
+  - Qaysi turdagi o'zgaruvchiga ishora qilishini ko'rsatish kerak (masalan, int, char)  
+  - Va yulduzcha * qo'yiladi  
+  Misol: int* p;  
+  Ko'rsatkichlar faqat qiymat turlari (value type) uchun e'lon qilinadi: int, double, struct, char va boshqalar.
+
+• O'zgaruvchining manzilini olish uchun & (ampersand) operatori ishlatiladi.  
+  Masalan: &x — x o'zgaruvchining manzili.  
+  Agar ko'rsatkich oldidan * (yulduzcha) qo'ysangiz,  
+  ko'rsatkich saqlayotgan manzildagi qiymatga murojaat qilasiz.  
+  Masalan: *p — p ko'rsatkich ko'rsatayotgan joydagi qiymat.
+
+• Adres arifmetikasi — ko'rsatkichlar ustida bajariladigan maxsus amallar.  
+  Quyidagi amallar mumkin:  
+  - Ko'rsatkichlarni taqqoslash (==, !=, <, >)  
+  - Ko'rsatkichlarni ayirish (farq — nechta blok oraliq)  
+  - Ko'rsatkichlarni indekslash (p[i])  
+  - Ko'rsatkichga butun son qo'shish (p + k)  
+  - Ko'rsatkichdan butun son ayirish (p - k)  
+  Har bir amalda tur hajmi hisobga olinadi (int=4 bayt, char=2 bayt).
+
+• Agar struktura faqat qiymat turlari (value type) maydonlarga ega bo'lsa,  
+  uning ekzemplyari uchun ko'rsatkich e'lon qilish mumkin.  
+  Misol:  
+      struct Point { public int X, Y; }  
+      Point p;  
+      Point* ptr = &p;  // ✅ MUMKIN
+
+• fixed blok — ko'rsatkich orqali xotiraga murojaat qilishda xavfsizlikni ta'minlaydi.  
+  Massivlar, satrlar heapda saqlanadi, Garbage Collector (GC) ularni siljitishi mumkin.  
+  fixed — shu manzilni "bog'lab" qo'yadi, GC siljitmaydi.  
+  Misol:  
+      fixed (int* p = arr) { ... }
+
+• Massiv nomi — o'ziga o'zi ko'rsatkichdir.  
+  U birinchi elementning manzilini anglatadi.  
+  Massiv elementlari xotirada ketma-ket, biri-birining orqasidan joylashadi.  
+  Shu sababli ko'rsatkich arifmetikasi bilan barcha elementlarga murojaat qilish mumkin.
+
+• Ko'rsatkichlar orqali matn (string) belgilariga murojaat qilish mumkin.  
+  Satr — ichki qurilishi jihatidan belgilar massiviga o'xshaydi.  
+  fixed (char* p = txt) { ... } — satrning har bir belgiga to'g'ridan-to'g'ri kirish.
+
+• Ko'rsatkichga ishora qiluvchi ko'rsatkich ham e'lon qilish mumkin.  
+  Bu — "ko'p manzilli adresatsiya" deyiladi.  
+  Misol:  
+      int x = 10;  
+      int* p = &x;    // p — x ning manzili  
+      int** pp = &p;  // pp — p ning manzili  
+      **pp = 20;      // x = 20
+
+• Ko'rsatkichlar ishlatiladigan kod bloki unsafe kalit so'zi bilan belgilanadi.  
+  Loyiha ham "xavfsiz bo'lmagan kod" (unsafe code) rejimida kompilyatsiya qilinishi kerak.  
+  Visual Studio: loyiha xususiyatlarida "Allow unsafe code" ni yoqish kerak.
+
+Eslatma: Ko'rsatkichlar — kuchli, lekin xavfli vosita.  
+Faqat kerak bo'lganda, tushungan holda ishlating.

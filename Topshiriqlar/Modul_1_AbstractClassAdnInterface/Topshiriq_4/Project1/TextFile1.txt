@@ -1,0 +1,20 @@
+﻿Dastur yozing, unda quyidagilar mavjud bo‘ladi:
+
+Ikki himoyalangan (protected) butun sonli maydonga ega abstrakt klass.
+
+Klassda ikki butun sonli argumentli konstruktor bo‘lishi kerak.
+
+Klassda butun sonli indeksli abstrakt indeksator e’lon qilingan bo‘lishi kerak.
+
+So‘ng:
+
+Butun sonli argumentli va butun natijali metodga ega interfeys yarating.
+
+Yuqoridagi abstrakt klassdan meros olib, interfeysni amalga oshiruvchi klass yarating.
+
+Ushbu hosilaviy klassda:
+
+Indeksator shunday bo‘lishi kerakki, agar indeks juft bo‘lsa, u birinchi maydonga murojaat qilsin, toq bo‘lsa — ikkinchi maydonga.
+
+Metod esa: ikkala maydon qiymatining yig‘indisini metod argumentiga ko‘paytirib natija sifatida qaytarsin.
+

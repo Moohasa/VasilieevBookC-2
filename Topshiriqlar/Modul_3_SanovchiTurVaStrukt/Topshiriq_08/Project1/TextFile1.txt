@@ -1,0 +1,13 @@
+﻿Dastur yozing, unda quyidagilar bo'lsin: 
+
+Ikki xil struct e'lon qiling: 
+Matnli — string maydoni bor
+Belgili — char maydoni bor
+Matnli strukturada metod bo'lsin: 
+Bitta int argument qabul qilsin (indeks)
+Belgili turidagi yangi obyekt qaytarsin
+Qaytariladigan obyektning char maydoni — Matnlining string maydonidagi
+indeksdagi belgi bo'lsin
+Masalan:
+Matnli m = new Matnli("Salom");
+Belgili b = m.Ol(2); → b.Simbol = 'l' 

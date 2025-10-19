@@ -1,0 +1,19 @@
+﻿9. Bitta dastur yozing, unda **umumiy klass** bo'lsin.
+
+Bu klass quyidagi xususiyatlarga ega bo'lishi kerak:
+
+• Klassda **yopiq maydon** sifatida **T turidagi massivga havola** 
+(`T[]`) bo'lishi kerak.
+• Konstruktor — massivni boshlang'ich qiymat sifatida qabul qilsin.
+• Klassda **operator +** qayta belgilangan bo'lishi kerak.
+  - Ikki obyekt ustida `+` amali bajarilganda — ularning massivlari 
+  **birlashtirilsin**.
+  - Natija — yangi obyekt, unda birlashtirilgan massiv.
+• Natija ham xuddi shu umumiy klassning obyekti bo'lsin.
+
+Masalan:
+```csharp
+MyArray<int> A = new MyArray<int>(new int[]{1,2,3});
+MyArray<int> B = new MyArray<int>(new int[]{4,5,6});
+MyArray<int> C = A + B;
+// C ning massivi: {1,2,3,4,5,6}

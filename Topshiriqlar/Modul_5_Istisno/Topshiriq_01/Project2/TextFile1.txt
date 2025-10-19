@@ -1,0 +1,16 @@
+﻿V1. Foydalanuvchi konsol orqali butun sonli massiv hajmini kiritsin.
+Massiv yaratilsin, natural sonlar bilan to'ldirilsin, keyin ekranga 
+chiqarilsin. Massiv hajmi uchun noto'g'ri (noma'lum) qiymat kiritilganda 
+yoki raqam emas narsa kiritilganda xatolikni boshqaring. 
+
+Foydalanuvchi massiv hajmini kiritadi (int size)
+Kiritilgan qiymat:
+Raqam bo'lishi kerak
+Musbat butun son bo'lishi kerak (0 yoki manfiy bo'lmasin)
+new int[size] — massiv yaratiladi
+Massiv natural sonlar bilan to'ldiriladi (masalan: 1, 2, 3, ..., size)
+Natija ekranga chiqariladi
+Xatoliklar:
+FormatException → agar foydalanuvchi "salom" kabi harf kiritsa
+OverflowException → juda katta son kiritilsa
+Manfiy yoki nol hajm → mantiqiy xato

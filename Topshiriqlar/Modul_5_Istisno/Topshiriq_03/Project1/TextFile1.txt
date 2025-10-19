@@ -1,0 +1,19 @@
+﻿Ax = B chiziqli tenglamani butun sonlar to'plamida yeching.
+Yechim: x — butun son bo'lishi kerak, shunda A * x = B.
+Yechim faqat quyidagi hollarda mavjud:
+
+B % A == 0 (ya'ni B ni A ga qoldiqsiz bo'lish mumkin)
+A == 0 va B == 0 → cheksiz ko'p yechim (x ixtiyoriy butun son)
+Agar A == 0, lekin B != 0 → yechim yo'q
+Barcha xatolarni boshqaring. 
+
+Agar A ≠ 0:
+B % A == 0 → x = B / A butun son → yechim bor
+B % A != 0 → x butun son emas → yechim yo'q
+Agar A == 0:
+B == 0 → 0*x = 0 → barcha x yechim → "cheksiz ko'p"
+B ≠ 0 → 0*x = B → yechim yo'q
+❗ Xatoliklar:
+FormatException — foydalanuvchi raqam emas kiritsa
+OverflowException — juda katta son kiritilsa
+DivideByZeroException — B % A da A == 0

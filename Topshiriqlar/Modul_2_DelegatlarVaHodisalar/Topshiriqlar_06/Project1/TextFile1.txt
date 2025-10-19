@@ -1,0 +1,6 @@
+﻿Delegatlar va anonim metodlardan (lambda-ifodalardan) foydalanib,
+hech qanday argument qabul qilmaydigan, lekin kun nomi 
+(masalan, "Dushanba", "Seshanba", ... "Yakshanba") qaytaradigan delegat 
+yarating. Har safar delegat chaqirilganda, keyingi kunning nomi qaytarilishi kerak.
+"Yakshanba"dan keyin yana "Dushanba" qaytishi kerak — ular doimiy aylanma 
+(siklik) ketma-ketlikda bo'lsin.

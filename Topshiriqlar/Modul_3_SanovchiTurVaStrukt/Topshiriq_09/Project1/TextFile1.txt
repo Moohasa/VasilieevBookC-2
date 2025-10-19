@@ -1,0 +1,10 @@
+﻿Dastur yozing, unda quyidagilar bo'lsin: 
+
+struct e'lon qiling, unda ikki int maydoni bo'lsin: 
+Qiymat — maksimal (yoki minimal) son
+Indeks — shu sonning massivdagi o'rni
+Statik metod yarating: 
+Argumenti: int[] massiv
+Qaytargani: struct turidagi obyekt
+Agar massiv null yoki bo'sh bo'lsa — nima qilish kerak?
+Metod maksimal element (yoki minimal) va uning indeksini qaytarsin. 

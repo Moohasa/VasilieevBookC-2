@@ -1,0 +1,4 @@
+﻿3. Dastur yozing, unda belgilar massivi ikkita yordamchi oqim yordamida 
+to'ldirilsin: birinchi yordamchi oqim juft indeksli elementlarni lotin 
+harflari bilan to'ldirsin, ikkinchi yordamchi oqim esa toq indeksli 
+elementlarni kriyillitsa harflari bilan to'ldirsin.

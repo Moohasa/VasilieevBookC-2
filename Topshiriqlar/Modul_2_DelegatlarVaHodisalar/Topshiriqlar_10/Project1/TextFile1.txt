@@ -1,0 +1,17 @@
+﻿Dastur yozing, unda birorta klass bo'lsin, undagi voqea (event) bilan.
+Bu voqea matnli (string) argument qabul qiladi, lekin hech narsa qaytarmaydi (void).
+Klassda matnli maydon (field) bo'lishi kerak — bu ob'ekt nomi.
+Ob'ekt yaratilganda, unga nom beriladi (masalan, "Sensor1").
+Klassda voqea yuzaga keltiruvchi metod bo'lishi kerak — u hech qanday argument qabul qilmaydi.
+Voqea yuz berganda, ob'ektning o'z nomi argument sifatida uzatiladi.
+Yana boshqa klass yarating — u bitta metodga ega bo'lsin, bu metod:
+string qabul qilsin,
+Hech narsa qaytarmasin (void),
+Konsolga string argumentni chop etsin.
+Asosiy dasturda:
+Ikkita ob'ekt birinchi klassdan yaratilsin (masalan, obj1, obj2).
+Bitta ob'ekt ikkinchi klassdan yaratilsin.
+Ikkala birinchi klass ob'ektining voqeasiga ham bir xil metod ulansin (ya'ni bitta
+ob'ektning metodi ikkita voqea uchun ham event handler bo'lsin).
+Har bir birinchi klass ob'ekti voqea yuzaga keltirsin.
+Natijada, qayta qayta nomlar konsolga chop etilsin.

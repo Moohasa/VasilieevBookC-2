@@ -1,0 +1,20 @@
+﻿4. Bitta dastur yozing, unda **umumiy klass** bo'lsin.
+
+Bu klass quyidagi xususiyatlarga ega bo'lishi kerak:
+
+• Klassda **umumiy turdagi indeksator** (`this[T index]`) bo'lishi kerak.
+• Klassda **yopiq maydon** sifatida **umumiy turdagi massivga
+havola** (`T[]`) bo'lishi kerak.
+• Indeksga murojaat qilish:
+  - Qiymat o'qilganda → massivning shu indeksdagi elementi qaytarilsin.
+  - Qiymat belgilanganda → massivning shu indeksdagi elementiga qiymat
+  berilsin.
+• Massivni boshlang'ich holatga keltirish uchun konstruktor ham bo'lishi 
+kerak.
+
+Masalan:
+```csharp
+MyArray<string> arr = new MyArray<string>(5); // 5 ta elementli
+arr[0] = "Birinchi";
+arr[1] = "Ikkinchi";
+Console.WriteLine(arr[0]); // Birinchi

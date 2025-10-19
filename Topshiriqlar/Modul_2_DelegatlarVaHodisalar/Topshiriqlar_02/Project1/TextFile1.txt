@@ -1,0 +1,14 @@
+﻿Belgili argument qabul qiladigan, natija qaytarmaydigan (void) metodlar
+uchun delegat e’lon qilish.
+
+Sinf yaratish, uning bitta belgi turidagi maydoni bo‘lishi va 
+shu maydonga qiymat beruvchi metod bo‘lishi 
+(bu metod bitta belgili argument qabul qiladi va hech narsa qaytarmaydi).
+
+Shu sinfning obyektlaridan iborat massiv yaratish.
+
+Delegatning obyektini yaratish va unga massivdagi har bir obyektning 
+maydon qiymatini o‘zgartiruvchi metodini qo‘shish.
+
+Delegat orqali chaqiruv natijasini tekshirish.
+

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\my_projects\\Vasilev_2\\Listinglar\\Modul_05_Istisnolar\\Listing_06_FoydalanuvchiKlasslar\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{856C5C4B-E7C7-47D6-A410-D0AF3A2A3BB9}|Project1.csproj|d:\\my_projects\\vasilev_2\\listinglar\\modul_05_istisnolar\\listing_06_foydalanuvchiklasslar\\project1\\codefile1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{856C5C4B-E7C7-47D6-A410-D0AF3A2A3BB9}|Project1.csproj|solutionrelative:codefile1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CodeFile1.cs",
+              "DocumentMoniker": "D:\\my_projects\\Vasilev_2\\Listinglar\\Modul_05_Istisnolar\\Listing_06_FoydalanuvchiKlasslar\\Project1\\CodeFile1.cs",
+              "RelativeDocumentMoniker": "CodeFile1.cs",
+              "ToolTip": "D:\\my_projects\\Vasilev_2\\Listinglar\\Modul_05_Istisnolar\\Listing_06_FoydalanuvchiKlasslar\\Project1\\CodeFile1.cs",
+              "RelativeToolTip": "CodeFile1.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA9wCwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:32:57.672Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

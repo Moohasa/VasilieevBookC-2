@@ -1,0 +1,5 @@
+﻿"Klass yarat, uning ichida maxfiy massiv bo'lsin, indeksator orqali 
+elementlarga kirish mumkin bo'lsin. Keyin statik metod yarat: 
+u obyekt qabul qilsin, uning ichidagi massiv hajmini qaytarsin. 
+Xatolik boshqarishdan foydalan." 
+

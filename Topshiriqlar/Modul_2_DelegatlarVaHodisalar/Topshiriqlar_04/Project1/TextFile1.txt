@@ -1,0 +1,17 @@
+﻿. Shunday dastur yozingki, unda butun son argument qabul qiladigan va
+butun son qiymat qaytaradigan metodlar bilan ishlash uchun delegat 
+e’lon qilinsin.
+
+Bir klass tasvirlang. Bu klassda faqat o‘qish uchun mo‘ljallangan 
+indeksator bo‘lsin.
+
+Indeksator natijada delegat obyektiga havola qaytarishi kerak. 
+Bu delegat obyektining ichida bitta butun son argumentli metodga 
+havola bo‘ladi. Metod natija sifatida berilgan argumentni darajaga 
+ko‘tarilgan holatida qaytaradi, bunda daraja qiymati indeksatorning 
+indeksi bilan belgilanadi.
+
+Umumiy effekt shunday bo‘lishi kerak:
+Agar obj nomli klass obyekti mavjud bo‘lsa va uni manfiy bo‘lmagan k 
+indeksi bilan chaqirsak (obj[k]) hamda qavs ichida n argument bersak 
+(obj[k](n)), u holda natija sifatida n ning k-darajasi chiqishi kerak.

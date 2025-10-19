@@ -1,0 +1,18 @@
+﻿2. Bitta dastur yozing, unda **statik umumiy metod** bo'lsin.
+
+Metod:
+- Hech qanday natija qaytarmasin (`void`)
+- Bitta argument qabul qilsin — **T turidagi massiv** (`T[]`)
+- Metod chaqirilganda — massiv elementlari **siklik ravishda o'ngga 
+surilsin**:
+
+> Birinchi element → ikkinchi o'rinda  
+> Ikkinchi element → uchinchi o'rinda  
+> ...  
+> Oxirgi element → birinchi o'rinda
+
+Masalan:
+```csharp
+int[] arr = { 10, 20, 30, 40 };
+ShiftRight(arr);
+// Natija: { 40, 10, 20, 30 }

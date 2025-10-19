@@ -1,0 +1,6 @@
+﻿5. Butun sonli massivga havola hamda belgilar massiviga havola saqlaydigan
+klassga ega dastur yozing. Shu klassning obyektini yarating hamda ikkita 
+yordamchi oqim ishga tushiring. Ulardan biri obyektning belgilar massivini 
+to'ldirishi, ikkinchisi esa butun sonli massivini to'ldirishi kerak. 
+To'ldirish usulini o'zingiz taklif qiling (masalan, tasodifiy belgilar va 
+sonlar).

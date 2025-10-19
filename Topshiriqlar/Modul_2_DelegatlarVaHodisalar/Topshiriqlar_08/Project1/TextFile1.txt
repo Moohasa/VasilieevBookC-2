@@ -1,0 +1,11 @@
+﻿Dastur yozing, unda:
+Butun son qabul qilib, butun son qaytaradigan metodlarga mos keladigan
+delegat e'lon qiling.
+Statik metod yarating, u ikki ta argument qabul qilsin — 
+har biri shu delegatga havola (ya'ni metodga havola).
+Statik metod natija sifatida ham delegatga havola qaytarsin.
+Bu qaytarilgan delegat ikki ta metodni ketma-ket bajaruvchi 
+metodga ishora qilsin.
+Ya'ni: agar f va h berilgan bo'lsa, natijaviy metod n argumenti uchun 
+f(h(n)) ni hisoblasin.
+Shu statik metod ishlashini tekshirish uchun namuna keltiring.

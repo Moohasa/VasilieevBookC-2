@@ -1,0 +1,21 @@
+Rezume: Delegatlar va Hodisalar
+
+- Delegat — bu ma’lumotlar tipi bo‘lib, u klassga o‘xshash. Delegatning nusxasi (ekzemplyari) maxsus obyekt bo‘lib, metodlarga havola qilishi mumkin. Delegat ta’rifida `delegate` kalit so‘zi ishlatiladi, undan keyin metod natija turi ko‘rsatamiz, so‘ngra delegat nomi va uning argumentlari (metodga mos) beriladi.
+
+- Delegat nusxasini yaratish oddiy obyekt yaratishga o‘xshaydi. Delegat turidagi o‘zgaruvchi e’lon qilinadi va unga yangi delegat yaratiladi, bunda metodga havola ko‘rsatiladi. Shuningdek, delegat turidagi o‘zgaruvchiga to‘g‘ridan-to‘g‘ri metod havolasi ham tayinlanishi mumkin.
+
+- Nestatistik metodga havola: obyekt nomi va nuqta orqali metod nomi ko‘rsatiladi. Statistik metodga havola: klass nomi va nuqta orqali metod nomi.
+
+- Delegat nusxasi bir nechta metodlarga havola qilishi mumkin. Metod havolasini qo‘shishda `+=` operatori ishlatiladi. Havolani olib tashlashda `-=` operatori ishlatiladi.
+
+- Delegat nusxasi chaqirilishi mumkin. Chaqirilganda unga mos ravishda argumentlar beriladi va delegatga havola qilingan barcha metodlar shu argumentlar bilan chaqiriladi. Agar metodlar natija qaytarsa, delegat chaqiruvi oxirgi metod natijasini qaytaradi.
+
+- Anonim metod — bu kod blokidan tashkil topgan metod bo‘lib, u delegat tipidagi o‘zgaruvchiga qiymat sifatida tayinlanadi. Anonim metod `delegate` kalit so‘zi bilan, natija turi ko‘rsatilmasdan, metod nomi o‘rniga beriladi. U tashqi o‘zgaruvchilarga ham murojaat qilishi mumkin.
+
+- Lambda ifodalar anonim metodlarga alternativa bo‘lib, metodni belgilaydi va delegatga tayinlanadi. Lambda sintaksisi: argumentlar va metod tanasi orasida `=>` operatori ishlatiladi. Ba’zi sintaksis qoidalari bor, masalan, agar bitta argument bo‘lsa, qavslar yozilmaydi; agar tanada bitta buyruq bo‘lsa, qavslar olinishi mumkin; agar tanada faqat `return` bo‘lsa, `return` kalit so‘zi yozilmaydi.
+
+- Hodisa — bu avtomatik xabar yuborish mexanizmi bo‘lib, bitta obyekt boshqa obyektlarni xabardor qiladi. Hodisa maxsus klass a’zosi sifatida e’lon qilinadi. Odatda, hodisa `public` (ommaviy) bo‘ladi, undan keyin `event` kalit so‘zi, delegat turi va hodisa nomi ko‘rsatiladi. Delegat hodisaga bog‘langan metodlar imzolarini belgilaydi.
+
+- Hodisa uchun metodlarni qo‘shishda `+=`, olib tashlashda `-=` operatorlari ishlatiladi. Hodisani faqat shu klass ichidagi kod chaqirishi mumkin. Hodisa chaqirilganda uning argumentlari delegatga mos bo‘ladi va hodisaga qo‘shilgan barcha metodlar avtomatik chaqiriladi.
+
+- Hodisa va delegat o‘rtasidagi farq: hodisa xususiyat va maydon o‘rtasidagi farqdek ishlaydi. Har bir hodisaga ikki maxsus aksessor mavjud: `add` (qo‘shish) va `remove` (olib tashlash). `+=` operatori chaqirilganda `add` aksessori, `-=` operatori chaqirilganda `remove` aksessori ishga tushadi. Bu aksessorlar hodisa e’lonida aniq ifodalangan bo‘lishi mumkin.

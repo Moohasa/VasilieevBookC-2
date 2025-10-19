@@ -1,0 +1,15 @@
+﻿8. Bitta dastur yozing, unda **statik umumiy metod** bo'lsin.
+
+Metod:
+- Bitta argument qabul qilsin — **T turidagi qiymat**
+- Ushbu qiymatning **turiga qarab**, konsolga uchta xabardan birini chiqarsin:
+  1. Agar argument `int` bo'lsa → `"Bu int turidagi qiymat"`
+  2. Agar argument `char` bo'lsa → `"Bu char turidagi qiymat"`
+  3. Agar argument `int` ham, `char` ham bo'lmasa → `"Bu int ham emas, char ham emas"`
+
+Masalan:
+```csharp
+ShowType(42);        // "Bu int turidagi qiymat"
+ShowType('A');       // "Bu char turidagi qiymat"
+ShowType("Salom");   // "Bu int ham emas, char ham emas"
+ShowType(3.14);      // "Bu int ham emas, char ham emas"

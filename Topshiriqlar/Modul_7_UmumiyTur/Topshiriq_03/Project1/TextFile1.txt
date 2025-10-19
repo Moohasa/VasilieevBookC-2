@@ -1,0 +1,16 @@
+﻿3. Bitta dastur yozing, unda **umumiy klass** bo'lsin.
+
+Bu klass quyidagi xususiyatlarga ega bo'lishi kerak:
+
+• Klassda bitta **xususiyat (property)** bo'lishi kerak — 
+**umumiy turdagi** (`T`).
+• Xususiyat **qiymat qaytarishda** — **yopiq maydonning**
+(`private field`) qiymatini qaytarsin.
+• Xususiyatga **qiymat belgilashda** — ushbu qiymat **yopiq maydonga** 
+o'tkazilsin.
+
+Masalan:
+```csharp
+Box<string> box = new Box<string>();
+box.Value = "Salom";
+Console.WriteLine(box.Value); // Salom

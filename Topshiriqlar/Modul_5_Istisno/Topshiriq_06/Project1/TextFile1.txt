@@ -1,0 +1,9 @@
+﻿Statik, void metod yaratilsin
+Unga int number uzatilsin
+Agar juft son bo'lsa → ArithmeticException tashlansin
+Agar toq son bo'lsa → OverflowException tashlansin
+Asosiy dasturda while sikli:
+Foydalanuvchi son kiritsin
+Son metodga uzatilsin
+Xatolik ushlanib, "juft" yoki "toq" degan xabar chiqarilsin
+Agar raqam kiritilmasa → sikl to'xtasin

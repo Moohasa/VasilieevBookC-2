@@ -1,0 +1,12 @@
+﻿1. Bitta dastur yozing, unda **ikkita umumiy turdagi argumentga ega 
+bo'lgan statik umumiy metod** bo'lsin.
+
+Metod chaqirilganda:
+- Ikkala argumentning qiymati **o'zaro almashtirilishi** kerak bo'ladi.
+
+Masalan:
+```csharp
+int a = 10, b = 20;
+Swap(ref a, ref b);
+Console.WriteLine(a); // 20
+Console.WriteLine(b); // 10

@@ -1,0 +1,23 @@
+﻿Shartdagi asosiy talablar
+Delegat: hech qanday argument olmaydi va char qaytaradi.
+
+Klass:
+
+text (string) maydoni bo‘ladi.
+
+private maydon — delegatga havola.
+
+public read-only property** → qiymati shu delegatning havolasi.
+
+Konstruktor:
+
+string (matn) va bool (true/false) parametr oladi.
+
+Agar bool true → delegatga textning birinchi harfini qaytaradigan 
+anonim metod yoki lambda biriktiriladi.
+
+Agar bool false → textning oxirgi harfini qaytaradigan anonim metod yoki 
+lambda biriktiriladi.
+
+Oxirida obyektlar yaratib, property orqali metod sifatida chaqirib, 
+natijani chiqaramiz.

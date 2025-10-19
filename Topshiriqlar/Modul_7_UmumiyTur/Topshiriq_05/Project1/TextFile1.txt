@@ -1,0 +1,26 @@
+﻿5. Bitta dastur yozing, unda **ob'ektlar zanjiri** (chain of objects)
+yaratilgan bo'lsin.
+
+Bu zanjir quyidagicha tashkil etiladi:
+- Bir nechta obyekt bor
+- Har bir obyekt **keyingi obyektga havola** saqlaydi
+- Birinchi obyekt → ikkinchiga ishora qiladi
+- Ikkinchi obyekt → uchinchiga ishora qiladi
+- Va hokazo...
+- Oxirgi obyekt `null` ni ko'rsatadi
+
+Umumiy klass quyidagilarga ega bo'lishi kerak:
+- **Maydon**: `T` turidagi qiymat saqlaydigan (`data`)
+- **Maydon**: keyingi obyektga havola (`Next`) — `Node<T>` turida
+
+Shuningdek, ushbu zanjir bilan ishlash uchun **metodlar** taklif etilishi 
+kerak.
+
+Masalan:
+```csharp
+Node<int> first = new Node<int>(10);
+first.Next = new Node<int>(20);
+first.Next.Next = new Node<int>(30);
+
+// Chiqarish:
+// 10 -> 20 -> 30

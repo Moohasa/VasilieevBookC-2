@@ -1,0 +1,16 @@
+﻿1. Berilgan butun son uchun faktorial, ikki karra faktorial hamda 
+Fibonachchi ketma-ketligining soni hisoblansin. Har bir qiymatni hisoblash 
+uchun alohida yordamchi oqim ishga tushirilsin.
+
+Faktorial n! soni 1 dan n gacha bo'lgan barcha sonlarning ko'paytmasi 
+sifatida hisoblanadi, ya'ni:
+n! = 1 × 2 × 3 × ... × n
+
+Ikki karra faktorial n!! esa har ikkinchi sondan boshlab ko'paytirish orqali 
+topiladi:
+n!! = n × (n − 2) × (n − 4) × ... 
+Bu yerda oxirgi ko'paytuvchi n toq bo'lsa 1, juft bo'lsa 2 bo'ladi.
+
+Fibonachchi ketma-ketligida dastlabki ikkita son 1 ga teng, 
+keyingi har bir son avvalgi ikkita sonning yig'indisiga teng 
+(1, 1, 2, 3, 5, 8, 13, 21, ...).

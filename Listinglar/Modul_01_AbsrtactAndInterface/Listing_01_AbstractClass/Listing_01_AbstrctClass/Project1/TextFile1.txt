@@ -1,0 +1,42 @@
+﻿Abstrakt klasslardan foydalanish
+—  Vova Amaki. Gaykani burash kerak, gaykani.
+— O‘zing qil!
+— Menga mumkin emas, men chatlaninman(Boshliq, Yuqori darajadagi ishlarni bajaruvchi qatlam).
+(“Kin-dza-dza” filmidan)
+
+Boshlanishiga juda oddiy bir misolni ko‘rib chiqamiz, 
+unda abstrakt klass tasvirlanadi va undan meros olgan voris 
+klasslar yaratiladi.
+
+"Men o‘zim biror ish qilmayman — faqat boshqaraman, 
+bajarish esa vorislar zimmasida."
+
+Vova Amaki— bu asosiy (bazaviy) klass
+
+Gaykani qtirish — bu abstrakt metod
+
+Menga mumkin eams, men chatlianman(abstraktman-)) — bu abstrakt klass obyekt yarata olmaydi
+, ishni voris klass bajaradi
+
+abstract class Mexanik
+{
+    public abstract void Burash();
+}
+
+class Robot : Mexanik
+{
+    public override void Burash()
+    {
+        Console.WriteLine("gaykani burayapman, komandir!");
+    }
+}
+
+class Programma
+{
+    static void Main()
+    {
+        // Mexanik m = new Mexanik(); ❌ — Xatolik! Abstrakt klassdan obyekt yaratib bo‘lmaydi.
+        Mexanik m = new Robot();       // ✅ — Voris klass orqali ishlatilmoqda
+        m.Burash();                    // Natija: Tsappani burayapman, komandir!
+    }
+}

@@ -1,0 +1,11 @@
+﻿Dastur yozing, unda hafta kunlarini ifodalovchi enum e'lon qiling.
+Shuningdek, quyidagi imkoniyatlarni ta'minlang: 
+
+Sonli qiymat (masalan, 0, 1, ..., 7, 8, 100) bo'yicha mos hafta kuni 
+aniqlansin.
+Kunning takrorlanuvchi (davrli) tabiatini hisobga oling — masalan, 
+7 → Dushanba, 8 → Seshanba, 100 → Chorshanba (chunki 100 % 7 = 2). 
+Ikki enum qiymat (masalan, Dushanba va Juma) orasidagi minimal kunlar 
+farqi (masalan, 4 kun) aniqlansin.
+Farq musbat bo'lishi kerak, va eng qisqa masofa — to'g'ri yo'nalish 
+(oldinga yoki orqaga) hisobga olinadi. 

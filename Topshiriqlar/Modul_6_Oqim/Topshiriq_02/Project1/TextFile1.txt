@@ -1,0 +1,7 @@
+﻿2. Dasturda asosiy oqimda butun sonli o'zgaruvchiga ma'lum muntazam 
+oraliqlar bilan tasodifiy qiymat berilsin. Ikki ta yordamchi oqim ham 
+muntazam ravishda (ma'lum vaqt oralig'ida) ushbu o'zgaruvchining qiymatini 
+tekshirsin. Birinchi yordamchi oqim o'zgaruvchining qiymati toq son 
+ekanligini tekshirsin. Ikkinchi yordamchi oqim esa qiymat 3 ga bo'linadigan 
+son ekanligini aniqlasin. Agar shart bajarilsa, mos oqim konsolga xabar 
+chiqarsin.

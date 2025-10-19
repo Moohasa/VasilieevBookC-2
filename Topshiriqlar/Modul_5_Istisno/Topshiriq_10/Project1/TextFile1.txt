@@ -1,0 +1,10 @@
+﻿Indeksatorli klassga ega dastur yozing. 
+
+Ob'ektni indekslaganda ifodaning qiymati sifatida int tipidagi butun son
+qaytarilsin hamda int tipidagi qiymat o'zlashtirilsin.
+O'zlashtiriladigan qiymatlar byte tipidagi elementlarga ega bo'lgan 
+massivga yozilsin.
+Istisnolar bilan ishlash va checked operatoridan foydalanib, indeksatorni 
+shunday tashkil etingki, agar indekslangan ob'ektga byte tipi uchun ruxsat 
+etilgan oraliqdan tashqari qiymat o'zlashtirilmoqchi bo'lsa, massivning 
+tegishli elementiga 255 qiymati berilsin.

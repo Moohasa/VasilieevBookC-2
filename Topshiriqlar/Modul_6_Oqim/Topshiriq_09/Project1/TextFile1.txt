@@ -1,0 +1,6 @@
+﻿9. Dastur yozing, unda yordamchi oqim yordamida quyidagi cheksiz qatorning 
+yig'indisi hisoblansin:
+
+∑ₙ₌₁^∞ 2ⁿ × (n + 1) / n!
+
+"Aniq" qiymati: 3e² − 1 ≈ 21,167168

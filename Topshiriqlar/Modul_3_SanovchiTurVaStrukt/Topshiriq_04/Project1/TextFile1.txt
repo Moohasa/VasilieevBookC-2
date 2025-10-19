@@ -1,0 +1,12 @@
+﻿Dastur yozing, unda quyidagilar bo'lsin: 
+
+struct e'lon qiling, unda bitta maydon bo'lsin — int[] 
+(butun sonlar massivi).
+Konstruktor bitta argument qabul qilsin — 
+int uzunlik, bu massiv hajmini belgilaydi.
+Massiv tasodifiy (random) sonlar bilan to'ldirilsin.
+Quyidagi metodlar bo'lsin:
+int EngKatta() — massivdagi eng katta sonni qaytarsin.
+int EngKichik() — eng kichik sonni qaytarsin.
+double O'rtacha() — barcha sonlarning o'rtacha qiymatini qaytarsin 
+(summa / uzunlik).

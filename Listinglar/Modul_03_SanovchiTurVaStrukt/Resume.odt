@@ -1,0 +1,107 @@
+REZYUME: STRUCT VA ENUM MAVZUSI (C#)
+
+• Perечисление (enum) — bu butun sonli konstantalar to'plamidan tashkil topgan ma'lumot turi. 
+  Enum e'lon qilishda `enum` kalit so'zi, nomi va jingalak qavslar ichida konstantalar ro'yxati ko'rsatiladi.
+  Konstantalar qiymati standart ravishda 0 dan boshlanadi va har bir keyingi konstanta oldingisidan 1 taga katta bo'ladi.
+  Agar kerak bo'lsa, qiymatlarni aniq ko'rsatish ham mumkin.
+
+  Misol:
+  enum HaftaKuni
+  {
+      Dushanba,    // 0
+      Seshanba,    // 1
+      Chorshanba,  // 2
+      Payshanba,   // 3
+      Juma,        // 4
+      Shanba,      // 5
+      Yakshanba    // 6
+  }
+
+  Yoki aniq qiymat berish:
+  enum Rang
+  {
+      Qizil = 1,
+      Yashil = 2,
+      Sariq = 4
+  }
+
+• Enum turidagi o'zgaruvchiga faqat shu enumdagi konstantalardan biri qiymat sifatida beriladi. 
+  Konstanta enum nomi bilan nuqta orqali yoziladi. 
+  Kerak bo'lganda turni aniq o'zgartirish (casting) ham qo'llaniladi.
+
+  Misol:
+  HaftaKuni bugun = HaftaKuni.Juma;
+  Console.WriteLine(bugun);           // Juma
+  Console.WriteLine((int)bugun);      // 4
+
+  int raqam = 2;
+  HaftaKuni kun = (HaftaKuni)raqam;   // Chorshanba
+
+• Struct (struktura) klassga o'xshaydi, lekin klass reference type (havola turi) bo'lsa, 
+  struct value type (qiymat turi) hisoblanadi. Struct `struct` kalit so'zi bilan e'lon qilinadi.
+
+  Misol:
+  struct Nuqta
+  {
+      public int X;
+      public int Y;
+  }
+
+• Structlarda quyidagi cheklovlari mavjud:
+  - Maydonlar, metodlar, xususiyatlar, indeksatorlar, voqealar bo'lishi mumkin.
+  - A'zolar `public` yoki `private` bo'lishi mumkin (standart holatda `private`).
+  - `protected` ishlatilmaydi, chunki vorislik qo'llab-quvvatlanmaydi.
+
+• Structda metodlar orttirilishi (overload) va operatorlarni qayta belgilash ham mumkin.
+
+  Misol:
+  public static Nuqta operator +(Nuqta a, Nuqta b)
+  {
+      return new Nuqta { X = a.X + b.X, Y = a.Y + b.Y };
+  }
+
+• Structda konstruktorlar bo'lishi mumkin, lekin parametrsiz konstruktor (default) o'zgartirib bo'lmaydi.
+  Uni qayta yozib bo'lmaydi.
+
+• Structda destruktor (finalizer) bo'lmaydi.
+
+• Struct vorislikni qo'llab-quvvatlamaydi, lekin interfeyslarni amalga oshira oladi.
+
+  Misol:
+  interface IChiziluvchi
+  {
+      void Chiz();
+  }
+
+  struct Aylana : IChiziluvchi
+  {
+      public void Chiz()
+      {
+          Console.WriteLine("Aylana chizildi.");
+      }
+  }
+
+• Struct namunasini yaratish ikki xil usulda amalga oshiriladi:
+
+  1. Oddiy e'lon qilish:
+     Nuqta p;
+     p.X = 10;  // Maydonlarga avvalo qiymat berish kerak
+     p.Y = 20;
+
+  2. `new` kalit so'zi bilan:
+     Nuqta p = new Nuqta();
+     yoki
+     Nuqta p = new Nuqta { X = 10, Y = 20 };
+
+     Bu holda barcha maydonlar standart qiymatlar bilan (0, null, false) to'ldiriladi.
+
+• Struct turidagi o'zgaruvchiga boshqa struct o'zgaruvchini o'zlashtirish — maydonlarning bitma-bit nusxalanishini anglatadi.
+  Ya'ni, biri boshqasining aniq nusxasi bo'ladi, ular alohida xotirada saqlanadi.
+
+  Misol:
+  Nuqta p1 = new Nuqta { X = 5, Y = 5 };
+  Nuqta p2 = p1;           // p1 nusxasi p2 ga nusxalanadi
+  p2.X = 10;
+
+  Console.WriteLine(p1.X); // Natija: 5 (o'zgarmadi)
+  Console.WriteLine(p2.X); // Natija: 10

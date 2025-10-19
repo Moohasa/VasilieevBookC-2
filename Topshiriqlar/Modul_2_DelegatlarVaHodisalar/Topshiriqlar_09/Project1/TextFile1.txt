@@ -1,0 +1,7 @@
+﻿Shunday dastur yozingki, unda uchta haqiqiy son (double) argument qabul qiladigan statik metod bo‘lsin.
+Bu statik metodning natijasi — kvadratik uchhadni (kvadrat tenglama) hisoblaydigan metodga havola (delegat) bo‘lishi kerak.
+Kvadrat uchhadning koeffitsientlari — statik metodga berilgan a, b va c argumentlaridan olinadi.
+Ya’ni, agar statik metod chaqirilsa, masalan a, b va c sonlari bilan, natijada shunday metodga havola qaytadi, u metod x qiymati uchun
+
+a⋅x2+b⋅x+c
+ifodani hisoblab qaytaradi.

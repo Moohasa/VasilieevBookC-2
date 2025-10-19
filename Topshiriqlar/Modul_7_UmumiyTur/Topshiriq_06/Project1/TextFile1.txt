@@ -1,0 +1,27 @@
+﻿
+6. Bitta dastur yozing, unda **statik umumiy metod** bo'lsin.
+
+Metod:
+- Argument sifatida **T turidagi massiv** (`T[]`) qabul qilsin.
+- Massivdagi **eng katta yoki eng kichik elementni** topib, qaytarsin.
+- Natija: `T` turidagi bitta qiymat.
+
+⚠️ Muhim cheklov:
+- `T` turida **qiymatlarni solishtirish imkoniyati** bo'lishi kerak.
+- Shu sababli: `where T : IComparable<T>` cheklovi qo'yilishi kerak.
+
+Nega?
+- `IComparable<T>` interfeysi `CompareTo(T other)` metodi orqali ikki obyektni solishtirish imkonini beradi.
+- Masalan: `int`, `string`, `DateTime` — barchasi `IComparable<T>` ni amalga oshiradi.
+
+### `CompareTo()` qanday ishlaydi?
+
+| Holat | Qaytariladigan qiymat |
+|------|------------------------|
+| Birinchi < Ikkinchi | Manfiy son (masalan: -1) |
+| Birinchi > Ikkinchi | Musbat son (masalan: 1) |
+| Birinchi == Ikkinchi | 0 |
+
+Masalan:
+```csharp
+int result = a.CompareTo(b);

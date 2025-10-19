@@ -1,0 +1,27 @@
+﻿10. Bitta dastur yozing, unda **umumiy klass** bo'lsin.
+
+Bu klass quyidagi xususiyatlarga ega bo'lishi kerak:
+
+• Klassda **ikki umumiy tur parametri** bo'lsin: `TKey` va `TValue`.
+• Ikkita maydon:
+  - `TKey[] keys` — kalitlar massivi
+  - `TValue[] values` — qiymatlar massivi
+• Ikkala massiv ham **bir xil hajmda** bo'lsin.
+• Indeksator:
+  - **Kalit (`TKey`)** orqali qiymat (`TValue`) o'qilsin yoki o'rnatilsin.
+  - Ya'ni: `obj[key] = value;` yoki `TValue v = obj[key];`
+• Metodlar:
+  - Yangi juftlik qo'shish (Add)
+  - Mavjud juftlikni o'chirish (Remove)
+  - Har doim `keys.Length == values.Length` saqlansin
+
+Masalan:
+```csharp
+MyPair<string, int> data = new MyPair<string, int>();
+data.Add("Ali", 25);
+data.Add("Vali", 30);
+
+Console.WriteLine(data["Ali"]); // 25
+data["Vali"] = 35;
+Console.WriteLine(data["Vali"]); // 35
+data.Remove("Ali");

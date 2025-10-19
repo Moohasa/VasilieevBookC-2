@@ -1,0 +1,4 @@
+﻿8. Belgilar (char) dan tashkil topgan ikki o'lchamli massiv yaratuvchi dastur 
+yozing. Massiv tasodifiy belgilar bilan to'ldirilsin. To'ldirish ustunlar 
+bo'ylab amalga oshirilsin: har bir ustun alohida yordamchi oqimda 
+to'ldirilsin.

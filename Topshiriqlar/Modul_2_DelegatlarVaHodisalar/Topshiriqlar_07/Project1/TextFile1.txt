@@ -1,0 +1,15 @@
+﻿Bitta statik metodga ega bo'lgan dastur yozing.
+Bu statik metoddan:
+Birinchi argument sifatida — butun sonlar massivi (int[]) beriladi.
+Ikkinchi argument sifatida — boshqa metodga havola (reference) beriladi.
+Bu metod-argument:
+
+Bitta butun son qabul qiladi (int argument),
+Butun son qaytaradi (int result).
+Statik metod natija sifatida ham butun sonlar massivini qaytaradi.
+
+Bu natija massivining har bir elementi — asl massivdagi har bir elementni
+metod-argumentga uzatish orqali olingan javobdan tashkil topadi.
+
+Shuningdek, ushbu statik metod ishlashini tekshirish mexanizmini taklif 
+qiling.

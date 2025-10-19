@@ -1,0 +1,17 @@
+﻿Dastur yozing. Unda:
+
+Hech qanday argument olmaydigan va natija sifatida butun son qaytaradigan interfeys bo‘lsin.
+
+Ushbu interfeys asosida ikki sinf (klass) yarating.
+
+Har bir klassda butun sonli maydon (field) bo‘lsin.
+
+Birinchi klassda interfeysdagi metod juft sonlar yig‘indisini qaytarsin.
+
+Ikkinchi klassda esa toq sonlar yig‘indisini.
+
+Nechta son yig‘indiga kiritilishi — har bir obyektning field qiymatiga bog‘liq bo‘lsin.
+
+Natijada:
+Metod qanday ishlashini tekshirib ko‘ring — klass obyektidan to‘g‘ridan-to‘g‘ri va interfeys tipidagi o‘zgaruvchi orqali chaqirib.
+

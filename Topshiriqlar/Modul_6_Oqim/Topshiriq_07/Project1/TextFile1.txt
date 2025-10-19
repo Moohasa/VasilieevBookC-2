@@ -1,0 +1,6 @@
+﻿7. Butun sonli ikki o'lchamli massiv yaratuvchi dastur yozing. Massiv 
+satrlari ketma-ket to'ldirilsin: birinchi satr 2 ning darajalari bilan 
+(2^0, 2^1, 2^2, ...), ikkinchi satr 3 ning darajalari bilan 
+(3^0, 3^1, 3^2, ...), uchinchi satr 4 ning darajalari bilan va hokazo. 
+Har bir satrni to'ldirish uchun alohida yordamchi oqim ishga tushirilsin.
+Oqimlar uchun obyekt o'zgaruvchilari massiv ko'rinishida tashkil etilsin.

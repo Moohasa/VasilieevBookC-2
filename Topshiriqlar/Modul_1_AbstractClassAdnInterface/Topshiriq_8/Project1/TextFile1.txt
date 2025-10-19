@@ -1,0 +1,17 @@
+﻿Dastur tuzing, unda sinf ikkita interfeys asosida yaratiladi.
+Har bir interfeysda faqat o‘qish uchun (read-only) mo‘ljallangan 
+matnli (string) xossa mavjud va ularning nomlari bir xil.
+
+Sinfda:
+
+bu xossaning umumiy (oddiy, ya'ni implicit) realizatsiyasi 
+amalga oshiriladi;
+
+har bir interfeys uchun aniq (explicit) implementatsiya ham beriladi.
+
+Dasturda sinf obyekti ustida quyidagilar amalga oshiriladi:
+
+obyektdan to‘g‘ridan-to‘g‘ri foydalanilganda umumiy xossa ishlatiladi;
+
+interfeyslar orqali murojaat qilinganda esa, har bir interfeysga tegishli
+xossa qiymatlari olinad

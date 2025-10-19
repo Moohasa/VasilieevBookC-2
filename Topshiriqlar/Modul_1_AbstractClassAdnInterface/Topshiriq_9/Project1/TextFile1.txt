@@ -1,0 +1,26 @@
+﻿9. Quyidagi talablar asosida dastur yozing:
+
+Abstrakt sinf yarating. Unda:
+
+Himoyalangan (protected) simvollar massivi (char[]) bor.
+
+Konstruktoriga matn (string) kiritiladi, va shu matn asosida massiv yaratiladi va to‘ldiriladi.
+
+Bir metod bo‘lsin: u butun son argument qabul qilib, massivdagi tegishli indeksdagi belgini qaytarsin.
+
+Yana ikki argumentli abstrakt metod bo‘lsin: (int, char), hech nima qaytarmaydi. Bu metod massivdagi belgilarni almashtiradi.
+
+Interfeys yarating. Unda:
+
+Yuqoridagi abstrakt metodga nomi bir xil, lekin bitta string argumentli metod bo‘lsin. Bu yangi massiv yaratadi.
+
+Shuningdek, indeksator bo‘lsin: u char qiymat qaytaradi va int indeks oladi. (get/set ishlashi kerak)
+
+Bitta sinf yarating. U abstrakt sinfdan voris oladi va interfeysni implement qiladi.
+
+Abstrakt metodni shunday yozingki, u massiv elementini almashtirsin.
+
+Interfeysdagi metod yangi massiv yaratib, uni matndan to‘ldirsin.
+
+Indeksator orqali massivdagi elementga kirish va yangilash imkonini yarating.
+

@@ -1,0 +1,18 @@
+﻿Dastur yozing, unda quyidagilar bo'lsin: 
+
+Ikki xil struct e'lon qiling: 
+Birli — bitta int maydoni bor
+Ikki — ikki int maydoni bor: A va B
+Operatorli metod yarating:
++ orqali ikki Birli obyekti qo'shilsin
+Natija — Ikki turi bo'lsin
+Ikkining A maydoni = birinchi Birlining qiymati
+Ikkining B maydoni = ikkinchi Birlining qiymati
+Masalan:
+Birli x = new Birli(5);
+Birli y = new Birli(8);
+Ikki r = x + y; → r.A = 5, r.B = 8 
+Ikki strukturada metod bo'lsin: 
+Hech qanday argument qabul qilmasin
+Birli[] massiv qaytarsin (2 ta element)
+r.ToBirlar() → [ new Birli(r.A), new Birli(r.B) ]
